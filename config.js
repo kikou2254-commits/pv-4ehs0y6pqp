@@ -1,9 +1,9 @@
 window.PV_CONFIG = {
-  "videoSrc": "video.mp4?b=3",
+  "videoSrc": "video.mp4?b=4",
   "fps": 30,
   "totalFrames": 3575,
-  "label": "鏡開き審査 ショート v3",
-  "lsKey": "pv-kagami-comments-v3",
+  "label": "鏡開き審査 ショート v4",
+  "lsKey": "pv-kagami-comments-v4",
   "segments": [
     [
       0.0,
